@@ -1,13 +1,13 @@
 import { Link } from 'react-router-dom'
 
+
 function Navbar() {
   return (
     <nav className="bg-green-700 text-white shadow-md">
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2 text-xl font-bold hover:text-green-200 transition-colors">
-          <span className="text-2xl">💊</span>
-          <span>FarmaReact</span>
+          <span>Farmacius</span>
         </Link>
 
         {/* Links */}
