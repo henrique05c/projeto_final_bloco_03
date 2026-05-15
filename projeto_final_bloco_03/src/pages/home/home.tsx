@@ -4,7 +4,7 @@ import { Pill, ListBullets, PlusCircle } from '@phosphor-icons/react'
 function Home() {
   return (
     <div className="flex flex-col items-center">
-      {/* Hero */}
+    
       <section className="w-full bg-green-700 text-white py-20 px-6 flex flex-col items-center text-center gap-6">
         <div className="flex items-center gap-3">
           <Pill size={48} weight="fill" color="#bbf7d0" />
